@@ -137,3 +137,7 @@ LiveView and the generated auth flows. CI also runs `mix format
 
 This is a finished demo, not an active product. Issues and pull requests are
 welcome, but expect slow replies.
+
+## License
+
+[MIT](LICENSE)
