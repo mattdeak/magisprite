@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" class="[scrollbar-gutter:stable]">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="csrf-token" content={get_csrf_token()} />
+    <meta
+      name="description"
+      content="Create beautiful pixel art sprites instantly with Magisprite's AI-powered tools. Transform your ideas into game-ready pixel art with ease."
+    />
+    <meta
+      name="keywords"
+      content="pixel art, sprite generator, AI art, game development, pixel sprites"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={url(~p"/")} />
+    <meta property="og:title" content={assigns[:page_title] || "Magisprite"} />
+    <.live_title suffix="">
+      {assigns[:page_title] || "Magisprite"}
+    </.live_title>
+    <link phx-track-static rel="stylesheet" href={~p"/assets/app.css"} />
+    <script defer phx-track-static type="text/javascript" src={~p"/assets/app.js"}>
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.1/fabric.min.js">
+    </script>
+  </head>
+  <body class="bg-gray-900">
+    {@inner_content}
+    <.footer />
+  </body>
+</html>

@@ -1,0 +1,64 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+#sprite-container {
+  transition: opacity 250ms ease-in-out;
+}
+
+.no-select {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+canvas {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+#canvas-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  #user-menu {
+    width: calc(100vw - 2rem);
+    right: -1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  #canvas-div {
+    min-width: auto !important;
+    min-height: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1;
+    max-width: 512px;
+  }
+
+  .canvas-container {
+    width: 100% !important;
+    height: 100% !important;
+    position: absolute !important;
+    top: 50%; /* Center vertically */
+    left: 50%; /* Center horizontally */
+    transform: translate(-50%, -50%); /* Perfect centering */
+  }
+
+  #pixel-canvas {
+    width: 100% !important;
+    height: 100% !important;
+  }
+}
+
+/* Ensure proper touch handling on mobile */
+@media (hover: none) and (pointer: coarse) {
+  .canvas-container {
+    touch-action: none;
+  }
+}
